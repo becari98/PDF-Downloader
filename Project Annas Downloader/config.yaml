@@ -1,0 +1,14 @@
+search_query: "Nietzsche-Forschung"
+start_page: 1
+max_pages: 3
+download_dir: "./data/downloads"
+headless: true
+retry_attempts: 5
+delay_min: 2
+delay_max: 10
+allowed_extensions:
+  - ".pdf"
+  - ".epub"
+min_file_size_kb: 50
+log_file: "./logs/scraper.log"
+db_path: "./data/library.db"

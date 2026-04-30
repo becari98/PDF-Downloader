@@ -1,0 +1,6 @@
+playwright
+aiohttp
+aiofiles
+pandas
+PyYAML
+tenacity
